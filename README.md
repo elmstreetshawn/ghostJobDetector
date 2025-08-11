@@ -116,8 +116,8 @@ cd ghostJobDetector
 ## 🆘 Support
 
 - **Issues**: [GitHub Issues](https://github.com/yourusername/ghostJobDetector/issues)
-- **Email**: support@ghostjobdetector.com
-- **Twitter**: [@GhostJobDetector](https://twitter.com/ghostjobdetector)
+- **Email**: elmstreetshawn@gmail.com
+- **Twitter**: [@Automatetowin](https://twitter.com/automatetowin)
 
 ## 📄 License
 
