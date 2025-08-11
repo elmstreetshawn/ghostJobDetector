@@ -1,0 +1,24 @@
+
+{
+  "manifest_version": 3,
+  "name": "Ghost Job Detector",
+  "version": "0.1",
+  "description": "Detects likely ghost job listings and flags them in real time.",
+  "permissions": ["activeTab", "scripting"],
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.linkedin.com/jobs/*",
+        "*://*.linkedin.com/jobs/view/*", 
+        "*://*.linkedin.com/jobs/collections/*",
+        "*://*.linkedin.com/jobs/search/*",
+        "*://*.indeed.com/*",
+        "*://*.indeed.com/viewjob*", 
+        "*://*.indeed.com/jobs/view/*",
+        "*://*.greenhouse.io/*/jobs/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ]
+}
